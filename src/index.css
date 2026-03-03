@@ -1,13 +1,18 @@
 :root {
   --color-bg: #FDFBF7;
   --color-text: #1A1A1A;
-  --color-accent: #B22222; /* Deep red signature/hanko */
+  --color-accent: #B22222;
+  /* Esse é o Kanji */
   --color-border: #E5E0D8;
   --color-card: #FFFFFF;
-  --color-muted: #808080;
-  
+  --color-muted: #272727;
+
   --font-sans: 'Inter', sans-serif;
   --font-serif: 'Noto Serif JP', serif;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 * {
@@ -25,7 +30,12 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
   font-family: var(--font-serif);
   font-weight: 500;
   color: var(--color-text);
@@ -72,12 +82,25 @@ a:hover {
   background-color: var(--color-accent);
 }
 
-/* Utilities */
-.text-accent { color: var(--color-accent); }
-.text-center { text-align: center; }
-.text-muted { color: var(--color-muted); }
-.mb-4 { margin-bottom: 1rem; }
-.mb-8 { margin-bottom: 2rem; }
+.text-accent {
+  color: var(--color-accent);
+}
+
+.text-center {
+  text-align: center;
+}
+
+.text-muted {
+  color: var(--color-muted);
+}
+
+.mb-4 {
+  margin-bottom: 1rem;
+}
+
+.mb-8 {
+  margin-bottom: 2rem;
+}
 
 /* Buttons */
 .btn {
@@ -156,7 +179,7 @@ a:hover {
   letter-spacing: 0.05em;
 }
 
-/* Minimal Animations */
+/* Animações */
 .fade-up {
   opacity: 0;
   transform: translateY(20px);

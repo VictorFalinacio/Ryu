@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <defs>
+    <filter id="shadow">
+      <feDropShadow dx="3" dy="3" stdDeviation="2" flood-opacity="0.3"/>
+    </filter>
+  </defs>
+  <!-- Slight rotation for the hanko aesthetic -->
+  <g transform="rotate(8 50 50)">
+    <rect x="10" y="10" width="80" height="80" rx="8" ry="8" fill="#B22222" stroke="#800000" stroke-width="4" filter="url(#shadow)"/>
+    <text x="50" y="65" font-family="serif" font-size="52" font-weight="900" fill="white" text-anchor="middle">龍</text>
+  </g>
+</svg>

@@ -119,6 +119,26 @@
   font-size: 0.95rem;
 }
 
+.studio-image-wrapper {
+  margin: 60px auto;
+  max-width: 1000px;
+  border-radius: 8px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  border: 1px solid var(--color-border);
+  position: relative;
+  z-index: 10;
+}
+
+.studio-image {
+  width: 100%;
+  height: auto;
+  max-height: 500px;
+  object-fit: cover;
+  display: block;
+  border-radius: 8px;
+  /* Adicionado borda diretamente a imagem também para fix */
+}
+
 /* Gallery Section */
 .gallery-grid {
   display: grid;
@@ -150,11 +170,15 @@
   opacity: 1;
 }
 
-.gallery-placeholder {
-  font-family: var(--font-serif);
-  font-size: 3rem;
-  color: var(--color-bg);
-  opacity: 0.3;
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s ease;
+}
+
+.gallery-item:hover .gallery-img {
+  transform: scale(1.05);
 }
 
 .footer {
@@ -164,4 +188,26 @@
   margin-top: 100px;
   font-size: 0.9rem;
   color: var(--color-muted);
+}
+
+/* Location / Map */
+.location-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.map-wrapper {
+  overflow: hidden;
+  border-radius: 8px;
+  filter: grayscale(80%) contrast(1.1);
+  transition: filter 0.3s ease;
+}
+
+.map-wrapper:hover {
+  filter: grayscale(0%) contrast(1);
 }
