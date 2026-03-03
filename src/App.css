@@ -21,6 +21,9 @@
   z-index: 10;
   max-width: 800px;
   padding: 0 20px;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: default;
 }
 
 .hero-title {
@@ -28,6 +31,10 @@
   letter-spacing: 0.1em;
   margin-bottom: 20px;
   position: relative;
+  user-select: none;
+  -webkit-user-select: none;
+  cursor: default;
+
 }
 
 .hanko-stamp {
