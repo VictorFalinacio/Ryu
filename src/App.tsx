@@ -10,6 +10,9 @@ function App() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 50);
     };
+    window.addEventListener("hashchange", () => {
+      window.history.pushState("", document.title, window.location.pathname);
+    }, false);
     window.addEventListener('scroll', handleScroll);
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
